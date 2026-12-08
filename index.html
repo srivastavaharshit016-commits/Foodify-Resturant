@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodify - Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Restaurant Header -->
+    <header id="home">
+        <h1>FOODIFY</h1>
+        <p>Delicious Food, <span>Happy Mood!</span></p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#categories">Categories</a>
+            <a href="#menu">Menu</a>
+            <a href="#order">Order Now</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <!-- About Restaurant -->
+        <section id="about" class="section">
+            <h2>About Us</h2>
+
+            <p>
+                Welcome to FOODIFY, where taste meets happiness!
+                We serve delicious and freshly prepared food
+                using high-quality ingredients.
+            </p>
+
+            <p>
+                Our mission is to provide customers with
+                <span>fresh, tasty and affordable food.</span>
+                <br>
+                Visit us with your family and friends
+                and enjoy every bite!
+            </p>
+        </section>
+
+        <!-- Food Categories -->
+        <section id="categories" class="section">
+            <h2>Food Categories</h2>
+
+            <ul>
+                <li>Pizza</li>
+                <li>Burgers</li>
+                <li>Chinese Food</li>
+                <li>Indian Food</li>
+                <li>Desserts</li>
+                <li>Beverages</li>
+            </ul>
+
+            <h2>Top 5 Popular Items</h2>
+
+            <ol>
+                <li>Cheese Burst Pizza</li>
+                <li>Classic Veg Burger</li>
+                <li>Paneer Tikka</li>
+                <li>White Sauce Pasta</li>
+                <li>Chocolate Brownie</li>
+            </ol>
+        </section>
+
+        <!-- Food Menu Table -->
+        <section id="menu" class="section">
+            <h2>Our Food Menu</h2>
+
+            <table>
+                <tr>
+                    <th>Item</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Availability</th>
+                </tr>
+
+                <tr>
+                    <td>Cheese Pizza</td>
+                    <td>Pizza</td>
+                    <td>₹199</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>Veg Burger</td>
+                    <td>Burger</td>
+                    <td>₹99</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>White Sauce Pasta</td>
+                    <td>Italian</td>
+                    <td>₹179</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>Paneer Tikka</td>
+                    <td>Indian</td>
+                    <td>₹229</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>Chocolate Brownie</td>
+                    <td>Dessert</td>
+                    <td>₹89</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>Cold Coffee</td>
+                    <td>Beverage</td>
+                    <td>₹79</td>
+                    <td>Available</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Special Offer -->
+        <section class="offer">
+            <h2>Today's Special Offer!</h2>
+
+            <p>
+                <span>BUY 1 GET 1 FREE</span>
+            </p>
+
+            <p>
+                Order your favourite pizza and get
+                one more pizza absolutely FREE!
+            </p>
+        </section>
+
+        <!-- Multimedia Section -->
+        <section class="section">
+            <h2>Our Delicious Food</h2>
+
+            <div class="food-gallery">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500"
+                     alt="Delicious Pizza">
+
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"
+                     alt="Delicious Burger">
+            </div>
+
+            <h3>Restaurant Audio</h3>
+
+            <audio controls>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+                        type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </section>
+
+        <!-- Order Form -->
+        <section id="order" class="section">
+            <h2>Order Now</h2>
+
+            <form>
+
+                <h3>Customer Information</h3>
+
+                <label>Name:</label>
+                <input type="text" placeholder="Enter your name" required>
+
+                <label>Email:</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Phone Number:</label>
+                <input type="tel" placeholder="Enter phone number" required>
+
+                <h3>Food Selection</h3>
+
+                <label>Select Food:</label>
+
+                <select required>
+                    <option value="">Choose Food</option>
+                    <option>Cheese Pizza</option>
+                    <option>Veg Burger</option>
+                    <option>White Sauce Pasta</option>
+                    <option>Paneer Tikka</option>
+                    <option>Chocolate Brownie</option>
+                    <option>Cold Coffee</option>
+                </select>
+
+                <label>Quantity:</label>
+                <input type="number" min="1" max="20" value="1">
+
+                <h3>Select Size</h3>
+
+                <label>
+                    <input type="radio" name="size" value="small">
+                    Small
+                </label>
+
+                <label>
+                    <input type="radio" name="size" value="medium">
+                    Medium
+                </label>
+
+                <label>
+                    <input type="radio" name="size" value="large">
+                    Large
+                </label>
+
+                <h3>Extra Toppings</h3>
+
+                <label>
+                    <input type="checkbox" name="topping" value="cheese">
+                    Extra Cheese
+                </label>
+
+                <label>
+                    <input type="checkbox" name="topping" value="mushroom">
+                    Mushroom
+                </label>
+
+                <label>
+                    <input type="checkbox" name="topping" value="olives">
+                    Olives
+                </label>
+
+                <label>
+                    <input type="checkbox" name="topping" value="jalapeno">
+                    Jalapeno
+                </label>
+
+                <h3>Delivery Address</h3>
+
+                <textarea rows="4" placeholder="Enter your full address"></textarea>
+
+                <br><br>
+
+                <button type="submit">Order Now</button>
+                <button type="reset" class="reset-btn">Reset</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer / Contact -->
+    <footer id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Address: Main Market, New Delhi, India</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Email: foodify@gmail.com</p>
+
+        <p>
+            Follow us:
+            <a href="https://www.instagram.com/">Instagram</a> |
+            <a href="https://www.facebook.com/">Facebook</a>
+        </p>
+
+        <p>© 2026 FOODIFY. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
